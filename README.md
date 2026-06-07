@@ -1,2 +1,14 @@
 # Playwright Automation Practice 
-Playwright test suite covering UI automation, visual testing, and more. 
+ 
+## Tech Stack 
+- Playwright 
+- TypeScript 
+- Visual Testing 
+- Shadow DOM 
+ 
+## Test Coverage 
+- UI Automation 
+- Visual Testing 
+- Screenshots 
+- Tables 
+- Shadow DOM 
