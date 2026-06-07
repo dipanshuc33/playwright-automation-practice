@@ -8,3 +8,4 @@ node_modules/
 
 # Ignore ZIP files
 *.zip
+Postman-win64-Setup.exe 
