@@ -11,9 +11,11 @@ test('timeout',async ({ page }) => {
  test.setTimeout(60_000) 
     await page.goto('https://playground.bondaracademy.com/')
    
-    await page.getByText('Forms').click()
+    //await page.getByText('Forms').click()
 
     // assertion time out defaut time out 5 sec
-    await expect(page).toHaveURL('https://playground.bondaracademy.com',{timeout:7000})
+    //await expect(page).toHaveURL('https://playground.bondaracademy.com',{timeout:7000})
+    await expect(page).toHaveURL('https://playground.bondaracademy.com/pages/iot-dashboard',{timeout:7000});
+
   test.slow() // this increases the  triple of the globle time ideally should be wtitten at the first line 
 })
